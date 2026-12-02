@@ -1,1 +1,3 @@
-* SCS:1.0/SC:S/NE:M/PII:N/SI:Y
+* SCS:1.0/SC:M/NE:L/PII:N/SI:N
+
+.github/workflows/security*  SCS:1.0/SC:M/NE:H/PII:Y/SI:Y
